@@ -4,15 +4,17 @@ O Sistema Muxiluxilu é uma plataforma digital integrada desenvolvida para moder
 
 A solução centraliza processos académicos, administrativos e comerciais, oferecendo um ambiente completo para instituições de ensino e formação profissional.
 
-🔹 Principais funcionalidades
+* Principais funcionalidades
 
-✔ Gestão de cursos (online, presencial e híbrido)
-✔ Venda e inscrição de cursos
-✔ Gestão de alunos e formandos
-✔ Gestão de centros de formação e unidades
-✔ Controle académico e administrativo
-✔ Gestão de estagiários do ensino médio e superior técnico-profissional
-✔ Acompanhamento de estágios e integração com o mercado
+* * ✔ Gestão de cursos (online, presencial e híbrido)
+* * ✔ Venda e inscrição de cursos
+* * ✔ Gestão de alunos e formandos
+* * ✔ Gestão de centros de formação e unidades
+* * ✔ Controle académico e administrativo
+* * ✔ Gestão de estagiários do ensino médio e superior técnico-profissional
+* * ✔ Acompanhamento de estágios e integração com o mercado
+***
+
 
 🔹 Objetivo do sistema
 
